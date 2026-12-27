@@ -211,8 +211,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 ],
               ),
               const UiAppearanceSection(),
-              const UiUpdateSection(storeId: 'netshield'),
-              const UiDeveloperSection(),
+              const UiUpdateSection(storeId: 'bastion'),
             ],
           );
         },

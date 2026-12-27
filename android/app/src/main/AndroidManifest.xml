@@ -11,7 +11,7 @@
     <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
 
     <application
-        android:label="NetShield"
+        android:label="Bastion"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher"
         android:allowBackup="false"
@@ -74,7 +74,7 @@
             android:name=".ShieldTileService"
             android:exported="true"
             android:icon="@mipmap/ic_launcher"
-            android:label="NetShield"
+            android:label="Bastion"
             android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
             <intent-filter>
                 <action android:name="android.service.quicksettings.action.QS_TILE"/>
@@ -88,7 +88,7 @@
         <receiver
             android:name=".NetShieldWidget"
             android:exported="true"
-            android:label="NetShield">
+            android:label="Bastion">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
             </intent-filter>

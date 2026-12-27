@@ -17,7 +17,7 @@ class NetShieldApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return UiApp(
-      title: 'NetShield',
+      title: 'Bastion',
       home: HomeScreen(store: store),
     );
   }
