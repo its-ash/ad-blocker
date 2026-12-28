@@ -1,4 +1,4 @@
-STORE_ID := bastion
+STORE_ID := ad-blocker
 
 .PHONY: run build clean test test-native
 
@@ -22,10 +22,10 @@ clean:
 	rm -rf dist
 
 # deploy, release, bump, store-check, store-meta, version
-EXTRA_ASSETS := dist/netshield.apk
+EXTRA_ASSETS := dist/netshield.apk dist/bastion.apk
 RELEASE_DEPS := legacy-asset
 
 legacy-asset:
-	@mkdir -p dist && cp "$(APK)" dist/netshield.apk
+	@mkdir -p dist && cp "$(APK)" dist/netshield.apk && cp "$(APK)" dist/bastion.apk
 
 include store.mk

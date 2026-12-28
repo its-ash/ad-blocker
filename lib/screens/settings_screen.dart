@@ -211,7 +211,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 ],
               ),
               const UiAppearanceSection(),
-              const UiUpdateSection(storeId: 'bastion'),
+              const UiUpdateSection(storeId: 'ad-blocker'),
             ],
           );
         },

@@ -62,7 +62,7 @@ class _HomeScreenState extends State<HomeScreen> {
   Widget build(BuildContext context) {
     return UiScaffold(
       appBar: UiAppBar(
-        title: 'Bastion',
+        title: 'Ad Blocker',
         actions: [
           UiIconButton(
             Icons.settings_rounded,

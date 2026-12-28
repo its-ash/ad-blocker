@@ -1,4 +1,4 @@
-# Bastion (package: netshield / com.itsash.netshield)
+# Ad Blocker (package: netshield / com.itsash.netshield)
 
 Whole-phone ad, tracker and malware blocker. A Kotlin `VpnService` runs a
 DNS-only tunnel: only DNS goes through it, every query is checked against the
@@ -12,12 +12,12 @@ rest goes to a DNS-over-HTTPS upstream. Flutter is only the UI.
   rules (`IpRules.routedBlockCidrs`) are also routed into the tunnel when
   `ipBlocking` is on, so direct TCP/UDP network calls fail fast (TCP RST / UDP
   drop) with per-app UID attribution and TLS SNI / HTTP Host inspection. Normal
-  non-blocked traffic never touches Bastion.
+  non-blocked traffic never touches Ad Blocker.
 - "Catch apps' own DNS" (`interceptDns`, default on) also routes `HARDCODED_V4/V6`
   (public resolvers) into the tunnel: their UDP 53 is filtered like normal DNS,
   TCP to them (DoH, DoT, DNS over TCP) gets a TCP reset (`Packets.tcpReset`) so apps
   fall back to plain DNS, other UDP (QUIC/DoQ) is dropped.
-- Bastion excludes itself (`addDisallowedApplication(packageName)`), so its DoH
+- Ad Blocker excludes itself (`addDisallowedApplication(packageName)`), so its DoH
   upstream and list downloads use the real network and never loop. Excluded apps
   ("Not blocking" list: auto-detected safe apps via `SafeApps` such as WhatsApp,
   Amazon, banking/UPI, calls, shopping, delivery, authenticators + user overrides;
@@ -100,10 +100,10 @@ rest goes to a DNS-over-HTTPS upstream. Flutter is only the UI.
 
 ## Release (Ash Store)
 
-- `store.json` (id `netshield`, repo its-ash/bastion), `store.mk`, `index.html` +
-  `CNAME` (`bastion.itsash.in`). See `../ash-store/store-kit/STORE.md`.
+- `store.json` (id `netshield`, repo its-ash/ad-blocker), `store.mk`, `index.html` +
+  `CNAME` (`ad-blocker.itsash.in`). See `../ash-store/store-kit/STORE.md`.
 - `make deploy` = bump version → build → commit, tag `vX.Y.Z`, push → GitHub
-  release with `bastion.apk` → topics, homepage, Pages. Never create releases,
+  release with `ad-blocker.apk` → topics, homepage, Pages. Never create releases,
   tags or asset names by hand.
 - Do not edit `store.mk` here. Edit `../ash-store/store-kit/store.mk`, then run
   `make store-sync` at the workspace root.
